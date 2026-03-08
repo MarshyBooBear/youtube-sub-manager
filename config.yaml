@@ -1,0 +1,32 @@
+# YouTube Subscription Manager Configuration
+# ============================================
+
+# Path to your OneDrive folder where videos will be saved.
+# A "YouTubeSubscriptions" subfolder will be created inside this path.
+# Use forward slashes or double backslashes on Windows.
+onedrive_path: "C:/Users/YourUsername/OneDrive"
+
+# Path to your subscriptions.csv file exported from Google Takeout.
+subscriptions_csv: "subscriptions.csv"
+
+# How many days back to check for new videos (default: 1 = last 24 hours).
+days_back: 1
+
+# Maximum video resolution to download. Common values: 1080, 720, 480.
+max_resolution: 1080
+
+# Path to the download history log (tracks already-downloaded videos).
+download_history: "download_history.json"
+
+# Directory where run logs are stored.
+log_directory: "logs"
+
+# Channels to temporarily skip without removing them from the CSV.
+# List channel IDs or channel titles (case-insensitive title match).
+skip_channels:
+  # - "UCxxxxxxxxxxxxxxxxxxxxxxxx"
+  # - "Some Channel Name"
+
+# Additional yt-dlp arguments (advanced users only).
+# These are passed directly to yt-dlp on every download.
+extra_ytdlp_args: []
